@@ -19,12 +19,14 @@ export default function Blog() {
               <Reveal delay={i * 0.04}>
                 <Link
                   to={`/blog/${post.slug}`}
+                  title={`Read ${post.title}`}
                   className="group grid grid-cols-1 items-center gap-6 border-b border-line py-8 transition-all duration-500 hover:bg-soft md:grid-cols-[220px_1fr_auto] md:hover:px-4"
                 >
                   <div className="aspect-[16/10] overflow-hidden rounded-xl bg-soft">
                     <img
                       src={post.image}
                       alt=""
+                      title={post.title}
                       loading="lazy"
                       decoding="async"
                       className="h-full w-full object-cover transition-transform duration-[1200ms] group-hover:scale-105"

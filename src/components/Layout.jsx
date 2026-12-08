@@ -48,22 +48,12 @@ export function Logo({ className = "" }) {
     <Link
       to="/"
       aria-label="Techlifai home"
-      className={`flex items-center gap-2.5 ${className}`}
+      title="Techlifai home"
+      className={`flex items-center ${className}`}
+      style={{ isolation: "isolate", backgroundColor: "var(--c-paper)" }}
     >
-      <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
-        <rect width="64" height="64" rx="16" fill="currentColor" />
-        <path
-          d="M18 18h28M27 18v28M37 18v28"
-          fill="none"
-          stroke="var(--c-paper)"
-          strokeWidth="5"
-          strokeLinecap="round"
-        />
-        <circle cx="45" cy="20" r="5" fill="var(--c-accent)" />
-      </svg>
-      <span className="font-display text-[1.15rem] font-semibold tracking-[-0.04em]">
-        techlifai
-      </span>
+      <span className="site-logo site-logo--light" aria-hidden="true" />
+      <span className="site-logo site-logo--dark" aria-hidden="true" />
     </Link>
   );
 }
@@ -179,6 +169,7 @@ function Header() {
             <NavLink
               key={link.to}
               to={link.to}
+              title={link.label}
               className={({ isActive }) =>
                 `px-3.5 py-2 text-[0.88rem] transition-colors duration-300 ${
                   isActive ? "text-ink" : "text-muted hover:text-ink"
@@ -198,6 +189,7 @@ function Header() {
           <ThemeToggle />
           <Button
             to="/contact"
+            title="Start a project with Techlifai"
             className="!px-5 !py-2.5 !text-[0.85rem]"
             wrapperClassName="max-sm:hidden"
           >
@@ -258,6 +250,7 @@ function Header() {
                   >
                     <Link
                       to={link.to}
+                      title={link.label}
                       className="flex items-baseline justify-between py-4 text-[2.1rem] font-medium tracking-[-0.04em] text-ink"
                     >
                       {link.label}
@@ -271,6 +264,7 @@ function Header() {
             </ul>
             <a
               href={`mailto:${CONTACT_EMAIL}`}
+              title="Email Techlifai"
               className="mt-10 font-mono text-[0.85rem] text-muted"
             >
               {CONTACT_EMAIL}
@@ -321,6 +315,7 @@ export function Footer() {
         <span className="eyebrow">Next project</span>
         <a
           href={`mailto:${CONTACT_EMAIL}`}
+          title="Email Techlifai"
           className="group block w-fit max-w-full text-[clamp(1.7rem,6.4vw,5.6rem)] leading-[1.05] font-medium tracking-[-0.045em] break-all md:break-normal"
         >
           <span className="link-u">{CONTACT_EMAIL}</span>
@@ -335,6 +330,7 @@ export function Footer() {
               <Link
                 key={to}
                 to={to}
+                title={label}
                 className="text-[0.92rem] text-muted transition-colors duration-300 hover:text-ink"
               >
                 <span className="link-u">{label}</span>
@@ -348,6 +344,7 @@ export function Footer() {
                 href={SOCIAL_LINKS[name]}
                 target="_blank"
                 rel="noreferrer"
+                title={`Techlifai on ${name}`}
                 className="text-[0.92rem] text-muted transition-colors duration-300 hover:text-ink"
               >
                 <span className="link-u">{name}</span>
@@ -372,6 +369,7 @@ function ChatButton() {
       target="_blank"
       rel="noreferrer"
       aria-label="Chat with Techlifai on WhatsApp"
+      title="Chat with Techlifai on WhatsApp"
       className="fixed right-5 bottom-5 z-30 grid h-12 w-12 place-items-center rounded-full bg-mint text-on-accent shadow-dropdown transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
     >
       <IconChat width="22" height="22" />
@@ -394,6 +392,7 @@ export function Layout({ children }) {
     <>
       <a
         href="#main"
+        title="Skip to main content"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[70] focus:rounded-full focus:bg-mint focus:px-4 focus:py-2 focus:text-on-accent"
       >
         Skip to content

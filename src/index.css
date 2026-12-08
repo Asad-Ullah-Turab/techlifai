@@ -46,6 +46,34 @@
   --c-shadow: rgba(20, 20, 10, 0.25);
 }
 
+.site-logo {
+  display: block;
+  width: 150px;
+  height: 48px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.site-logo--light {
+  background-image: url("./images/light_background.png");
+  mix-blend-mode: darken;
+}
+
+.site-logo--dark {
+  display: none;
+  background-image: url("./images/dark_background.png");
+  mix-blend-mode: lighten;
+}
+
+[data-theme="dark"] .site-logo--light {
+  display: none;
+}
+
+[data-theme="dark"] .site-logo--dark {
+  display: block;
+}
+
 @layer base {
   html {
     max-width: 100%;

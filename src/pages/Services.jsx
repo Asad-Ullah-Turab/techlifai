@@ -39,7 +39,11 @@ export default function Services() {
                   <span className="mt-1 text-mint">{serviceIcon(service)}</span>
                   <p className="m-0 max-w-[380px] text-muted">{service.desc}</p>
                 </div>
-                <Button to="/contact" variant="secondary">
+                <Button
+                  to="/contact"
+                  variant="secondary"
+                  title={`Discuss ${service.title} with Techlifai`}
+                >
                   Discuss this <IconArrow width="14" />
                 </Button>
               </div>

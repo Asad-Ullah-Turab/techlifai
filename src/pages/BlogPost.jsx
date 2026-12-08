@@ -47,6 +47,7 @@ export default function BlogPost() {
           <img
             src={post.image}
             alt={post.title}
+            title={post.title}
             decoding="async"
             className="mb-12 aspect-[16/9] max-h-[520px] w-full rounded-2xl border border-line object-cover"
           />
@@ -61,6 +62,7 @@ export default function BlogPost() {
             ))}
             <Link
               to="/blog"
+              title="All articles"
               className="mt-6 inline-flex items-center gap-1.5 text-[0.88rem] font-medium text-ink transition-colors hover:text-mint"
             >
               ← All articles

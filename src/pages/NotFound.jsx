@@ -12,7 +12,9 @@ export default function NotFound() {
       <div className="min-h-[80svh]">
         <PageHeader eyebrow="404" title="Lost in the build." />
         <div className="container-site mt-10">
-          <Button to="/">Back home</Button>
+          <Button to="/" title="Go back to the Techlifai homepage">
+            Back home
+          </Button>
         </div>
       </div>
     </>

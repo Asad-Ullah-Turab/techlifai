@@ -118,10 +118,10 @@ function Hero() {
             A small senior studio for brands that care about craft and results.
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button to="/contact">
+            <Button to="/contact" title="Book a call with Techlifai">
               Book a call <IconArrow width="15" />
             </Button>
-            <Button to="/projects" variant="secondary">
+            <Button to="/projects" variant="secondary" title="See projects">
               See work
             </Button>
           </div>
@@ -163,6 +163,7 @@ function ServiceRows() {
             <Reveal delay={Math.min(i * 0.03, 0.2)}>
               <Link
                 to={`/services#${service.title.toLowerCase().replaceAll(" ", "-")}`}
+                title={service.title}
                 className="group relative grid grid-cols-[2.5rem_1fr_auto] items-center gap-4 border-b border-line py-6 transition-all duration-500 hover:bg-soft hover:px-4 md:grid-cols-[4rem_1.2fr_1fr_auto] md:py-8"
               >
                 <span className="mono-label text-muted">
@@ -196,11 +197,12 @@ function ServiceRows() {
 function WorkCard({ project, offset }) {
   return (
     <Reveal className={offset ? "md:mt-24" : ""}>
-      <Link to="/projects" className="group block">
+      <Link to="/projects" title={`View ${project.title} project`} className="group block">
         <ImageReveal className="relative aspect-[4/3] rounded-2xl border border-line bg-soft">
           <img
             src={project.image}
             alt={project.title}
+            title={project.title}
             loading="lazy"
             decoding="async"
             className="h-full w-full object-cover transition-transform duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.06]"
@@ -223,8 +225,8 @@ export default function Home() {
   return (
     <>
       <Meta
-        title="Digital studio"
-        description="Techlifai designs and engineers websites, apps, SEO and AI automation."
+        title="Web Design, SEO, AI & Video Editing in Germany"
+        description="Techlifai is a digital studio in Germany building fast websites, Shopify & WordPress stores, apps, SEO, AI automation and video editing. Get a free quote."
       />
       <Hero />
       <Marquee />
@@ -240,7 +242,7 @@ export default function Home() {
           ))}
         </div>
         <div className="mt-16 md:mt-24">
-          <Button to="/projects" variant="secondary">
+          <Button to="/projects" variant="secondary" title="View all projects">
             All projects <IconArrow width="15" />
           </Button>
         </div>

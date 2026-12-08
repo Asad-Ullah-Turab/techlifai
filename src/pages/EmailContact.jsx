@@ -145,13 +145,14 @@ export default function EmailContact() {
             <p className="mb-8 max-w-[360px] text-muted">
               30 minutes. No pitch, just a useful conversation.
             </p>
-            <Button href={`mailto:${CONTACT_EMAIL}`}>
+            <Button href={`mailto:${CONTACT_EMAIL}`} title="Email Techlifai">
               Email us <IconArrow width="15" />
             </Button>
 
             <div className="mt-12 grid gap-4 border-t border-line pt-8">
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
+                title="Email Techlifai"
                 className="flex items-center gap-3 text-[0.95rem] text-muted transition-colors hover:text-ink"
               >
                 <IconMail width="18" className="shrink-0 text-mint" />
@@ -159,6 +160,7 @@ export default function EmailContact() {
               </a>
               <a
                 href={`tel:${CONTACT_PHONE}`}
+                title="Call Techlifai"
                 className="flex items-center gap-3 text-[0.95rem] text-muted transition-colors hover:text-ink"
               >
                 <IconPhone width="18" className="shrink-0 text-mint" />
@@ -339,6 +341,7 @@ export default function EmailContact() {
               target="_blank"
               rel="noreferrer"
               aria-label={`Follow Techlifai on ${name}`}
+              title={`Techlifai on ${name}`}
             >
               <SocialIcon width="16" height="16" />
               {name}

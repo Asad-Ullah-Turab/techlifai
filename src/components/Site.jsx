@@ -219,11 +219,17 @@ export function ArrowLink({ to, href, children, className = "" }) {
     />
   );
   return to ? (
-    <Link to={to} className={cls}>
+    <Link to={to} className={cls} title={children}>
       <span className="link-u">{children}</span> {icon}
     </Link>
   ) : (
-    <a href={href} target="_blank" rel="noreferrer" className={cls}>
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className={cls}
+      title={children}
+    >
       <span className="link-u">{children}</span> {icon}
     </a>
   );
