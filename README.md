@@ -3,9 +3,6 @@
 The marketing website for [Techlifai](https://techlifai.com), an Islamabad based studio offering
 Web Development, WordPress, Webflow, Shopify, App Development, SEO and AI Automation.
 
-A multi-page React single-page app with animated page transitions, smooth scrolling and a
-dark/light theme.
-
 ## Tech stack
 
 - **React 18** + **Vite 5**
