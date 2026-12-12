@@ -1,6 +1,6 @@
 # Techlifai: Digital Studio
 
-The marketing website for [Techlifai](https://techlifai.com), an Islamabad based studio offering
+The marketing website for [Techlifai](https://techlifai.com), an Germany based studio offering
 Web Development, WordPress, Webflow, Shopify, App Development, SEO and AI Automation.
 
 ## Tech stack
