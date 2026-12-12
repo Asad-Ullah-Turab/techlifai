@@ -1,6 +1,6 @@
 # Techlifai: Digital Studio
 
-The marketing website for [Techlifai](https://techlifai.com), an Germany based studio offering
+The marketing website for [Techlifai](https://techlifai.com), a Germany-based studio offering
 Web Development, WordPress, Webflow, Shopify, App Development, SEO and AI Automation.
 
 ## Tech stack
@@ -108,7 +108,7 @@ The template expects these variables: `name`, `email`, `service`, `budget`, `mes
 ## SEO
 
 - Per-page titles and descriptions via React Helmet
-- Open Graph tags and `ProfessionalService` JSON-LD (Islamabad) in `index.html`
+- Open Graph tags and `ProfessionalService` JSON-LD (Germany) in `index.html`
 - `FAQPage` schema on the home page and `BlogPosting` schema on each blog post
 - The 404 page is marked `noindex`
 - `public/sitemap.xml` and `public/robots.txt`: update the sitemap when adding routes or

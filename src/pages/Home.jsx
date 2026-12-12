@@ -115,7 +115,8 @@ function Hero() {
           className="mt-12 flex flex-col justify-between gap-8 border-t border-line pt-6 md:flex-row md:items-end"
         >
           <p className="m-0 max-w-[360px] text-[1.05rem] text-muted">
-            A small senior studio for brands that care about craft and results.
+            A Germany-based digital studio building websites, apps, SEO and AI automation for
+            brands that value craft and results.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button to="/contact" title="Book a call with Techlifai">
@@ -226,7 +227,7 @@ export default function Home() {
     <>
       <Meta
         title="Web Design, SEO, AI & Video Editing in Germany"
-        description="Techlifai is a digital studio in Germany building fast websites, Shopify & WordPress stores, apps, SEO, AI automation and video editing. Get a free quote."
+        description="Techlifai is a Germany-based digital studio designing and engineering websites, apps, SEO and AI automation for brands that value craft and results."
       />
       <Hero />
       <Marquee />
